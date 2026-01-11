@@ -1,10 +1,10 @@
-# Lerna v9 OIDC Publishing Example
+# Lerna v9 OIDC KİŞİSEL Example
 
-Example of trusted publishing with the upcoming lerna v9.
+Example of trusted kişiselwith the upcoming lerna v9.
 
 Please be sure to always follow the latest guidance from npm directly regarding permissions etc:
 
-https://docs.npmjs.com/trusted-publishers
+https://docs.npmjs.com/trusted-kisisel
 
 Here is how the example package that gets published from this repo's GitHub Actions has been configured to use OIDC trusted publishing on npm, and successfully forbids the use of any npm tokens whatsoever:
 
